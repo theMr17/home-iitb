@@ -1,1 +1,175 @@
-<h1>Hi</h1>
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Saptak Manna</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="root">
+    <div>
+      <h1 class="name-title">Saptak Manna</h1>
+      <p class="location">Kolkata, India</p>
+      <p class="description">
+        M.Tech CSE @IIT Bombay '28 ; AIR 92, GATE CS '26 ; GSoC '24 @Oppia<br>
+        Android application developer &amp; game developer. Ex-Android intern @Intelikart, @MirrorScore.
+      </p>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/saptak-manna/">LinkedIn</a> |
+        <a href="https://github.com/theMr17">GitHub</a> |
+        <a href="mailto:26m0765@iitb.ac.in">Email</a>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="section-title">About</h2>
+      <p>
+        I'm currently pursuing an M.Tech in Computer Science &amp; Engineering at IIT Bombay
+        (2026-2028) on a Teaching Assistantship, after finishing my B.Tech at the
+        University of Calcutta with an 8.28/10 CGPA. I qualified GATE CS 2026 with an
+        All India Rank of 92.
+      </p>
+      <p>
+        I like working across the stack - from storage engines and parsers to
+        real-time 3D simulations and Android apps - and I'm generally drawn to
+        systems programming, language implementation, and building small autonomous
+        simulations just to see how they behave.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Experience</h2>
+
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title">Google Summer of Code (Oppia)</span>
+          <span class="entry-date">May 2024 - Sep 2024</span>
+        </div>
+        <div class="entry-role">Contributor</div>
+        <p class="entry-desc">
+          Rebuilt Oppia Android's home screen and navigation from scratch in Kotlin
+          and Jetpack Compose to ship "Multiple Classrooms Support" over a 350-hour
+          project; including new ProtoBuf schemas, Dagger-managed feature flags,
+          a central classroom/topic recommendation controller, and tests covering
+          15+ critical user journeys.
+        </p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title">Intelikart</span>
+          <span class="entry-date">Oct 2023 - Apr 2024</span>
+        </div>
+        <div class="entry-role">Android Developer Intern</div>
+        <p class="entry-desc">
+          Built core features for the Intelikart Buyer App (profile management,
+          international support, scheduled orders) and led an 11-point refactor
+          of the order package to MVVM and Coroutines. Split a monolithic API
+          file into modular Retrofit endpoints and shipped 25+ pull requests.
+        </p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-row">
+          <span class="entry-title">MirrorScore</span>
+          <span class="entry-date">Feb 2023 - Sep 2023</span>
+        </div>
+        <div class="entry-role">Android Developer Intern</div>
+        <p class="entry-desc">
+          Built 7+ user-facing features from scratch across the Student and Teacher
+          apps; class dashboard, free trial scheduler, leaderboard, mock tests,
+          and integrated Razorpay for in-app payments across 5+ major releases.
+        </p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project">
+        <div class="project-row">
+          <span class="project-title">PenguinDB</span>
+          <span class="project-link"><a
+              href="https://github.com/makeshift-engineering/penguin-db">github.com/makeshift-engineering/penguin-db</a></span>
+        </div>
+        <div class="project-stack">Golang, gRPC, Protocol Buffers</div>
+        <p class="project-descriptoin">
+          A transactional LSM-tree key-value store with a concurrent skip-list
+          memtable, WAL-based crash recovery, Bloom-filtered SSTables, and a
+          SQL translation layer with its own lexer, AST, and recursive-descent parser.
+        </p>
+      </div>
+
+      <div class="project">
+        <div class="project-row">
+          <span class="project-title">AVS - Autonomous Vehicle Simulator</span>
+          <span class="project-link"><a href="https://github.com/rahulc0dy/AVS-PEG">github.com/AVS</a></span>
+        </div>
+        <div class="project-stack">TypeScript, Next.js, Three.js, TensorFlow.js</div>
+        <p class="project-descriptoin">
+          A browser-based 3D sandbox for editable road networks and neuroevolution-trained
+          driving agents, with real-time weight/bias editing and physics offloaded
+          to Web Workers to hold a stable 60 FPS.
+        </p>
+      </div>
+
+      <div class="project">
+        <div class="project-row">
+          <span class="project-title">Number with Units</span>
+          <span class="project-link"><a href="https://github.com/oppia/oppia-android/pull/6137">Oppia/#6137</a></span>
+        </div>
+        <div class="project-stack">Kotlin, LL(1) Parsing</div>
+        <p class="project-descriptoin">
+          A custom LL(1) recursive-descent parser and tokenizer for compound unit
+          expressions across 47+ unit types, backed by a 311-case test matrix.
+        </p>
+      </div>
+
+      <div class="project">
+        <div class="project-row">
+          <span class="project-title">Cravyn</span>
+          <span class="project-link"><a href="https://cravyn-web-frontend.vercel.app">Website</a></span>
+        </div>
+        <div class="project-stack">Kotlin, Next.js, PostgreSQL, Prisma, Socket.IO</div>
+        <p class="project-descriptoin">
+          A full-stack food ordering platform with three isolated web frontends and
+          a native Android app on top of a single role-based Node.js backend;
+          50+ REST endpoints and live order support over Socket.IO.
+        </p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">Education</h2>
+      <table>
+        <tr>
+          <td>M.Tech. in Computer Science and Engineering (TA)</td>
+          <td>IIT Bombay</td>
+          <td>2026 - 2028</td>
+          <td>N/A</td>
+        </tr>
+        <tr>
+          <td>B.Tech in Computer Science and Engineering</td>
+          <td>University of Calcutta</td>
+          <td>2022 - 2026</td>
+          <td>8.28</td>
+        </tr>
+        <tr>
+          <td>Class 12 (ISC)</td>
+          <td>Adamas International School</td>
+          <td>2022</td>
+          <td>95.5%</td>
+        </tr>
+        <tr>
+          <td>Class 10 (ICSE)</td>
+          <td>Adamas International School</td>
+          <td>2020</td>
+          <td>94.8%</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</body>
+
+</html>
